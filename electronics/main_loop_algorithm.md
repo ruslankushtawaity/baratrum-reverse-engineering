@@ -4,12 +4,12 @@
 
 ```mermaid
 graph TD
-    Start[Старт (Питание)] --> Init[Инициализация I2C, SPI, GPIO]
-    Init --> Poll[Опрос ToF-датчика]
-    Poll --> Check{Дистанция < 50 мм?}
+    Start["Старт (Питание)"] --> Init["Инициализация I2C, SPI, GPIO"]
+    Init --> Poll["Опрос ToF-датчика"]
+    Poll --> Check{"Дистанция < 50 мм?"}
     Check -- Нет --> Poll
-    Check -- Да --> Timer[Таймер удержания 1.5с]
-    Timer --> CheckTimer{Таймер истек?}
+    Check -- Да --> Timer["Таймер удержания 1.5 с"]
+    Timer --> CheckTimer{"Таймер истёк?"}
     CheckTimer -- Нет --> Poll
-    CheckTimer -- Да --> Toggle[Инверсия флага Play/Stop]
+    CheckTimer -- Да --> Toggle["Инверсия флага Play/Stop"]
     Toggle --> Poll
