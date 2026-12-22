@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" font-family="Arial, sans-serif">
+  <!-- Фон и рамка -->
+  <rect x="0" y="0" width="1000" height="700" fill="#ffffff"/>
+  <rect x="20" y="20" width="960" height="660" fill="none" stroke="#000" stroke-width="2"/>
+  <rect x="25" y="25" width="950" height="650" fill="none" stroke="#000" stroke-width="0.5"/>
+
+  <!-- Заголовок -->
+  <text x="500" y="50" text-anchor="middle" font-size="16" font-weight="bold">ЧЕРТЁЖ ОБЩЕГО ВИДА. ЯНДЕКС СТАНЦИЯ МИНИ (ПР №3)</text>
+
+  <!-- ================= ВИД СПЕРЕДИ ================= -->
+  <text x="280" y="85" text-anchor="middle" font-size="13" font-weight="bold">Вид спереди</text>
+
+  <!-- Ось симметрии Z -->
+  <line x1="280" y1="100" x2="280" y2="470" stroke="#000" stroke-width="0.8" stroke-dasharray="12 4 3 4"/>
+  <text x="290" y="112" font-size="10">Z</text>
+
+  <!-- Начало координат (0,0) — центр нижней линии основания -->
+  <circle cx="280" cy="450" r="3" fill="#000"/>
+  <text x="290" y="465" font-size="9">(0,0)</text>
+  <line x1="280" y1="450" x2="340" y2="450" stroke="#000" stroke-width="0.8"/>
+  <text x="345" y="453" font-size="9">X</text>
+
+  <!-- Контур корпуса: прямоугольник со скруглёнными верхними углами -->
+  <path d="M220 450 L220 180 Q220 130 270 130 L290 130 Q340 130 340 180 L340 450 Z" fill="#fff" stroke="#000" stroke-width="1.8"/>
+
+  <!-- Толщина стенки 1,2 мм (тонкими линиями) -->
+  <path d="M226 450 L226 182 Q226 136 272 136 L288 136 Q334 136 334 182 L334 450" fill="none" stroke="#000" stroke-width="0.7"/>
+  <text x="355" y="300" font-size="9">стенка 1,2 мм</text>
+  <line x1="334" y1="300" x2="355" y2="300" stroke="#000" stroke-width="0.6"/>
+
+  <!-- Верхняя сенсорная панель (условно) -->
+  <line x1="226" y1="150" x2="334" y2="150" stroke="#000" stroke-width="0.6" stroke-dasharray="3 2"/>
+  <text x="280" y="148" text-anchor="middle" font-size="8">сенсорная панель</text>
+
+  <!-- Осевая линия снизу по центру -->
+  <line x1="280" y1="450" x2="280" y2="480" stroke="#000" stroke-width="0.8" stroke-dasharray="8 3 2 3"/>
+
+  <!-- Размер ширины -->
+  <line x1="220" y1="490" x2="340" y2="490" stroke="#000" stroke-width="0.8"/>
+  <line x1="220" y1="485" x2="220" y2="495" stroke="#000" stroke-width="0.8"/>
+  <line x1="340" y1="485" x2="340" y2="495" stroke="#000" stroke-width="0.8"/>
+  <text x="280" y="505" text-anchor="middle" font-size="10">Ø 90,0</text>
+
+  <!-- Размер высоты (справочно) -->
+  <line x1="180" y1="130" x2="180" y2="450" stroke="#000" stroke-width="0.8"/>
+  <line x1="175" y1="130" x2="185" y2="130" stroke="#000" stroke-width="0.8"/>
+  <line x1="175" y1="450" x2="185" y2="450" stroke="#000" stroke-width="0.8"/>
+  <text x="168" y="290" font-size="10" transform="rotate(-90 168 290)">Высота (справочно)</text>
+
+  <!-- ================= ВИД СНИЗУ ================= -->
+  <text x="720" y="85" text-anchor="middle" font-size="13" font-weight="bold">Вид снизу</text>
+
+  <!-- Оси симметрии -->
+  <line x1="720" y1="100" x2="720" y2="470" stroke="#000" stroke-width="0.8" stroke-dasharray="12 4 3 4"/>
+  <line x1="540" y1="285" x2="900" y2="285" stroke="#000" stroke-width="0.8" stroke-dasharray="12 4 3 4"/>
+
+  <!-- Наружный контур (окружность) -->
+  <circle cx="720" cy="285" r="140" fill="#fff" stroke="#000" stroke-width="1.8"/>
+
+  <!-- Внутренняя полость (стенка 2,0 мм) -->
+  <circle cx="720" cy="285" r="130" fill="none" stroke="#000" stroke-width="0.8"/>
+
+  <!-- 4 крепёжных отверстия Ø2,5 по осям симметрии -->
+  <circle cx="720" cy="155" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+  <circle cx="720" cy="415" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+  <circle cx="590" cy="285" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+  <circle cx="850" cy="285" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+  <text x="735" y="150" font-size="8">Ø 2,5 (4 отв.)</text>
+
+  <!-- Прямоугольный контур гнезда USB Type-C по центру (9,24 × 3,50, R1,0) -->
+  <rect x="700" y="410" width="40" height="15" rx="4" ry="4" fill="#fff" stroke="#000" stroke-width="1.2"/>
+  <text x="720" y="440" text-anchor="middle" font-size="8">USB Type-C 9,24×3,50, R1,0</text>
+
+  <!-- Осевая линия через центр паза USB-C -->
+  <line x1="720" y1="400" x2="720" y2="435" stroke="#000" stroke-width="0.6" stroke-dasharray="4 2"/>
+
+  <!-- Размер диаметра кожуха -->
+  <line x1="580" y1="470" x2="860" y2="470" stroke="#000" stroke-width="0.8"/>
+  <line x1="580" y1="465" x2="580" y2="475" stroke="#000" stroke-width="0.8"/>
+  <line x1="860" y1="465" x2="860" y2="475" stroke="#000" stroke-width="0.8"/>
+  <text x="720" y="485" text-anchor="middle" font-size="10">Ø 90,0 (кожух)</text>
+
+  <!-- Размер диаметра шасси -->
+  <line x1="900" y1="155" x2="900" y2="415" stroke="#000" stroke-width="0.8"/>
+  <line x1="895" y1="155" x2="905" y2="155" stroke="#000" stroke-width="0.8"/>
+  <line x1="895" y1="415" x2="905" y2="415" stroke="#000" stroke-width="0.8"/>
+  <text x="918" y="285" font-size="9" transform="rotate(90 918 285)">Ø 84,5 (шасси)</text>
+
+  <!-- ================= ПРИМЕЧАНИЕ И ОСНОВНАЯ НАДПИСЬ ================= -->
+  <text x="40" y="555" font-size="10" font-weight="bold">Примечания:</text>
+  <text x="40" y="571" font-size="8.5">1. Начало координат (0,0) — центр нижней линии основания (вид спереди).</text>
+  <text x="40" y="584" font-size="8.5">2. Ось Z — вертикальная ось симметрии; на виде снизу оси проходят через центр паза USB-C.</text>
+  <text x="40" y="597" font-size="8.5">3. Толщина стенки — 1,2 мм (по методике); внутренняя полость кожуха — 2,0 мм.</text>
+  <text x="40" y="610" font-size="8.5">4. Крепёжные отверстия — 4× Ø2,5 мм, упрощённо, по осям симметрии.</text>
+  <text x="40" y="623" font-size="8.5">5. Паз USB Type-C — 9,24 × 3,50 мм, скругления R1,0.</text>
+  <text x="40" y="636" font-size="8.5">6. Чертёж выполнен с упрощениями по ГОСТ/ЕСКД.</text>
+
+  <!-- Основная надпись (упрощённо) -->
+  <rect x="620" y="560" width="360" height="120" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <line x1="620" y1="600" x2="980" y2="600" stroke="#000" stroke-width="0.8"/>
+  <line x1="620" y1="640" x2="980" y2="640" stroke="#000" stroke-width="0.8"/>
+  <line x1="760" y1="560" x2="760" y2="680" stroke="#000" stroke-width="0.8"/>
+  <text x="690" y="585" text-anchor="middle" font-size="10" font-weight="bold">Яндекс Станция Мини</text>
+  <text x="870" y="585" text-anchor="middle" font-size="9">Чертёж общего вида</text>
+  <text x="690" y="625" text-anchor="middle" font-size="9">ПР №3</text>
+  <text x="870" y="625" text-anchor="middle" font-size="9">Масштаб 1:1</text>
+  <text x="690" y="665" text-anchor="middle" font-size="9">Лист 1</text>
+  <text x="870" y="665" text-anchor="middle" font-size="9">ЕСКД</text>
+</svg>
